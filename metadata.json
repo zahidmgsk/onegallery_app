@@ -1,0 +1,6 @@
+{
+  "name": "OneGallery",
+  "description": "A beautifully crafted premium Android gallery app blending elements of OnePlus Gallery. Offers modern photo grid sorting, secure private vault hidden collections, trash recovery bin, smart albums, and optional AI Assistant integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
